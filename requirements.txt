@@ -1,0 +1,10 @@
+streamlit
+plotly
+matplotlib
+emoji
+pandas
+seaborn
+urlextract
+wordcloud
+nltk
+textblob
